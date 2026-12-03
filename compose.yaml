@@ -1,0 +1,10 @@
+services:
+  mysql:
+    image: 'mysql:latest'
+    environment:
+      - 'MYSQL_DATABASE=biblioteca'
+      - 'MYSQL_PASSWORD=123@Mudar'
+      - 'MYSQL_ROOT_PASSWORD=123@Mudar'
+      - 'MYSQL_USER=patoroco'
+    ports:
+      - '3307:3306'
